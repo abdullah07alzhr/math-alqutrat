@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "basma",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\D\\AppData\\Local\\Temp\\claude\\s\\702307112031\\scratchpad\\scripts\\serve.ps1", "C:\\Users\\D\\Desktop\\القدرات والتحصيلي\\موقع بصمة إتقان", "8766"],
+      "port": 8766
+    }
+  ]
+}
